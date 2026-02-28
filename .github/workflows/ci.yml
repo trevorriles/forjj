@@ -70,7 +70,7 @@ jobs:
         run: cargo build --release
 
       - name: Upload binary
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: forjj-${{ matrix.os }}
           path: target/release/forjj
