@@ -17,7 +17,7 @@ name = "forjj"
 
 [workspace.dependencies]
 # jj integration
-jj-lib = "0.38"
+jj-lib = "0.39"
 
 # Async runtime
 tokio = { version = "1", features = ["full"] }
